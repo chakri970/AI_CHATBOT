@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Streamlit cache
+.cache/
+
+# FAISS index and metadata
+.cache/index/
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: Jupyter notebooks checkpoints
+.ipynb_checkpoints/
