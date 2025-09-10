@@ -58,9 +58,9 @@ def fake_stream_response(chat_model, messages, placeholder, delay=0.02):
 
 # ------------------ Instructions Page ------------------
 def instructions_page():
-    st.title("📘 The Chatbot Blueprint")
+    st.title("The Chatbot Blueprint")
     st.markdown("""
-    ## 🚀 How to Use
+    ## How to Use
     - Organize chats into **folders** in the sidebar  
     - Use **➕ New Chat** to start fresh conversations  
     - Chats are automatically **named from your first message**  
